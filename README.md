@@ -1,28 +1,38 @@
 # Logic and Representation II
 
-Repository for studying Algorithm Design and Analysis.
+Repository for studying Algorithm Design and Analysis — Universidad de Antioquia.
 
 ## Structure
 
 ```
-├── course/              # Course materials and schedule
-│   └── Cronograma-LyR2.md
-├── self-taught/         # Self-study materials
-│   ├── docs/            # Documentation
-│   ├── exercises/       # Practice exercises
-│   ├── implementations/ # Code implementations
-│   ├── notes/           # Study notes
-│   ├── playground/      # Experimentation
-│   ├── projects/        # Projects
-│   ├── pyproject.toml   # Python configuration
-│   └── requirements.txt # Dependencies
+├── course/
+│   ├── classes/           # Class notes (.md) and interactive notebooks (.ipynb)
+│   ├── activities/        # Homework and practice exercises
+│   ├── Cronograma-LyR2.md # Course schedule
+│   └── TRACKING.md        # Personal progress tracker
+├── self-taught/           # Self-study materials
+│   ├── docs/
+│   ├── exercises/
+│   ├── implementations/
+│   ├── notes/
+│   ├── playground/
+│   ├── projects/
+│   ├── pyproject.toml
+│   └── requirements.txt
 └── README.md
 ```
 
 ## Overview
 
-- **course/**: Contains the official course schedule and materials for "Lógica y Representación II" at Universidad de Antioquia.
-- **self-taught/**: Contains personal study materials, exercises, implementations, and projects for self-paced learning.
+- **course/**: Official course materials — class notes, activities, schedule, and progress tracking.
+- **self-taught/**: Personal study materials, exercises, implementations, and projects for self-paced learning.
+
+## Course Progress
+
+| Class | Topic | Status |
+|---|---|---|
+| 1 | Estructuras Nodales y Listas Ligadas | Done |
+| 2 | Construcción de Listas Simplemente Ligadas | Done |
 
 ## Language
 
